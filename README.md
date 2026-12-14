@@ -142,7 +142,7 @@ Fora do ambiente de desenvolvimento, passo o tempo jogando no PC (*Minecraft* co
   <a href="https://github.com/GabHideki">
     <img src="https://img.shields.io/badge/GitHub-GabHideki-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/gab-hideki/">
     <img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Hideki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </div>
